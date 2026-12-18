@@ -1,0 +1,86 @@
+/* Main Page */
+.main {
+    background-color: #f4f7fb;
+}
+
+.block-container {
+    max-width: 1200px;
+    padding: 2rem 1rem 3rem;
+}
+
+/* Headings */
+h1 {
+    color: #172554;
+    font-size: 2.25rem;
+    font-weight: 800;
+}
+
+h2, h3 {
+    color: #1e3a5f;
+    font-weight: 700;
+}
+
+/* Buttons */
+.stButton button,
+.stDownloadButton button {
+    background: linear-gradient(90deg, #2563eb, #4f46e5);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 0.65rem 1rem;
+    font-weight: 600;
+}
+
+.stButton button:hover,
+.stDownloadButton button:hover {
+    color: white;
+    border-color: #1d4ed8;
+}
+
+/* Statistics Cards */
+[data-testid="stMetric"] {
+    background: white;
+    padding: 1rem;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+[data-testid="stMetricLabel"],
+[data-testid="stMetricLabel"] p,
+[data-testid="stMetricValue"],
+[data-testid="stMetricValue"] div {
+    color: black !important;
+}
+
+/* PDF Upload */
+.stFileUploader {
+    background: white;
+    border-radius: 10px;
+    padding: 0.75rem;
+}
+
+[data-testid="stFileUploader"] label,
+[data-testid="stFileUploader"] label p,
+[data-testid="stFileUploader"] small {
+    color: black !important;
+}
+
+/* Text Input and Tables */
+.stTextArea textarea {
+    border-radius: 10px;
+}
+
+[data-testid="stDataFrame"] {
+    background: white;
+    border-radius: 10px;
+}
+
+/* Divider and Footer */
+hr {
+    border-color: #dbeafe;
+}
+
+footer {
+    visibility: hidden;
+}

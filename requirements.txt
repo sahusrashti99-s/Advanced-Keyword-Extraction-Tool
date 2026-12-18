@@ -1,0 +1,8 @@
+streamlit
+scikit-learn
+pandas
+wordcloud
+matplotlib
+plotly
+pypdf
+yake
